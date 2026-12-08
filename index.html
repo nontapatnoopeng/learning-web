@@ -25,15 +25,14 @@
     <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
     <style>
         body {
-            background-color: #ffffff;
-            margin: 0;
-            font-family: "Sarabun", "Prompt", "Segoe UI", sans-serif;
-            background-color: var(--bg-page);
-            color: var(--text-dark);
+            font-family: "Kanit", "Sarabun", sans-serif;
+            background-color: #F4F8FD;
+            color: #1B2A5C;
             background-image: url("bgg.png");
-            background-size: 100% auto;
-            background-position: center top;
-            background-repeat: repeat-y;
+            background-size: cover;             /* ขยายรูปให้เต็มพื้นที่หน้าจอพอดี */
+            background-position: center center; /* จัดรูปให้อยู่กึ่งกลาง */
+            background-repeat: no-repeat;       /* ห้ามแสดงรูปซ้ำ */
+            background-attachment: fixed;       /* ล็อกรูปพื้นหลังให้อยู่กับที่เวลาเลื่อนหน้าจอ */
         }
         .pastel-card {
             background: #ffffff;
@@ -65,29 +64,35 @@
         }
         .btn-pastel-blue {
             background-color: var(--bg);
-  color: var(--primary);
+            color: var(--primary);
         }
         .btn-pastel-blue:hover {
             background-color: var(--bg);
-  color: var(--primary);
+            color: var(--primary);
         }
     </style>
 </head>
 <body class="min-h-screen flex flex-col justify-between selection:bg-peri">
 
-    <!-- Header / Navbar -->
-    <header class="bg-white/80 backdrop-blur-md border-b border-peri-soft sticky top-0 z-50">
-       
-        <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
-            
-            <div class="flex items-center space-x-3 cursor-pointer " onclick="switchTab('home')">
-                <span class="text-xl font-semibold tracking-wide text-ink">สื่อการเรียนรู้ภาษา <span class="text-denim-deep">HTML CSS JAVASCRIPT</span></span>
-            </div>
-            <nav class="flex  space-x-2 md:space-x-4 text-sm font-medium">
-                <button onclick="switchTab('home')" id="nav-home" class="px-4 py-2 rounded-full transition-all bg-peri text-ink">หน้าแรก</button>
-            </nav>
-        </div>
-    </header>
+    <!-- Header -->
+<header class="bg-white/80 backdrop-blur-md border-b border-peri-soft sticky top-0 z-50 relative">
+    
+    <!-- ส่วนที่ 1: โลโก้ logo2.png + ข้อความ ชิดขอบซ้าย -->
+    <div class="md:absolute md:left-6 md:top-1/2 md:-translate-y-1/2 flex items-center gap-3 px-6 pt-3 md:p-0">
+        <img src="logo2.png" alt="โลโก้เว็บไซต์" class="h-14 md:h-16 w-auto object-contain">
+        <span class="text-lg md:text-xl font-semibold tracking-wide text-ink">
+            สื่อการเรียนรู้ภาษา <span class="text-denim-deep">HTML CSS JAVASCRIPT</span>
+        </span>
+    </div>
+
+    <!-- ส่วนที่ 2: กล่องคุมปุ่ม "หน้าแรก" ให้ยังอยู่ที่ตำแหน่งเดิม -->
+    <div class="max-w-5xl mx-auto px-6 py-4 flex justify-end items-center min-h-[76px]">
+        <button onclick="window.location.href='index.html'" class="px-4 py-2 rounded-full text-sm font-medium bg-[#F9A825] text-ink hover:bg-[#FDE3B8] transition-all">
+        หน้าแรก
+        </button>
+    </div>
+
+</header>
 
     <!-- Main Container -->
     <main class="max-w-5xl mx-auto px-6 py-8 flex-grow w-full">

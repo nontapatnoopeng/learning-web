@@ -359,3 +359,8 @@ body {
 .register-text a:hover {
   text-decoration: underline;
 }
+/* สีป้ายแท็ก "หลังเรียน" แยกออกจาก Footer */
+.badge-posttest {
+    background-color: #4FA3E8; /* เปลี่ยนรหัสสีตรงนี้ได้ตามชอบ */
+    color: #ffffff;
+}
